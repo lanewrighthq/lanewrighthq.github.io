@@ -60,6 +60,7 @@
     th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
     th { width: 9em; font-weight: 600; }
     .note { color: var(--muted); font-size: 16px; margin: 18px 0 0; }
+    .episodes td:last-child { white-space: nowrap; text-align: right; }
 
     .follow a { display: block; text-decoration: none; }
     .follow .card:hover { border-color: var(--teal); }
@@ -117,6 +118,24 @@
           <tr><th>Structure</th><td>Sub-process, sequence flows with conditions and defaults</td></tr>
         </table>
         <p class="note">The modeler and the engine share one contract file, and tests on both sides check it. The modeler cannot offer an element the engine does not run.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>Season 0: how it was built</h2>
+        <table class="episodes">
+          <tr><th>Trailer</th><td>Why a BPMN engine for .NET, and why with AI</td><td><a href="https://youtu.be/ubzFMyetSDQ">Video</a></td></tr>
+          <tr><th>Episode 2</th><td>Running BPMN without a database</td><td><a href="https://youtu.be/qmTwEsf-ZMo">Video</a> · <a href="https://medium.com/lanewrighthq/the-token-model-and-the-state-machine-79441665b16b">Article</a></td></tr>
+          <tr><th>Episode 3</th><td>Writing our own expression language</td><td><a href="https://youtu.be/e5tHS7dxvOg">Video</a> · <a href="https://medium.com/lanewrighthq/why-not-an-existing-script-engine-79d2db97be4e">Article</a></td></tr>
+          <tr><th>Episode 4</th><td>Storage and concurrency</td><td><a href="https://youtu.be/xpbVBYjQEQU">Video</a> · <a href="https://medium.com/lanewrighthq/what-happens-when-two-commands-arrive-together-a0647ba74349">Article</a></td></tr>
+          <tr><th>Episode 5</th><td>Jobs, timers and the outbox</td><td><a href="https://youtu.be/mqLutbAIfo4">Video</a> · <a href="https://medium.com/lanewrighthq/what-if-a-step-runs-twice-bec7bb4266aa">Article</a></td></tr>
+          <tr><th>Episode 6</th><td>The API and its security</td><td><a href="https://youtu.be/kFaP8SWKyaI">Video</a> · <a href="https://medium.com/lanewrighthq/an-error-response-must-never-leak-a-secret-and-the-test-for-it-d85458b03a2d">Article</a></td></tr>
+          <tr><th>Episode 7</th><td>The contract between the modeler and the engine</td><td><a href="https://youtu.be/K7aQlXtRHZ8">Video</a></td></tr>
+          <tr><th>Episode 8</th><td>The load test: what broke</td><td><a href="https://youtu.be/qVYOgu970Hc">Video</a></td></tr>
+          <tr><th>Episode 9</th><td>How it was built with AI</td><td><a href="https://youtu.be/fOoZZ-bHZ9k">Video</a></td></tr>
+        </table>
+        <p class="note">The code in these episodes is the end of phase one, tag <a href="https://github.com/lanewrighthq/lanewright/tree/phase-1"><code>phase-1</code></a>. Episode 1, a live demo, comes later.</p>
       </div>
     </section>
 
